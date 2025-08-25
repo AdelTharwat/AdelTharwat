@@ -1,7 +1,4 @@
-## Hi there 👋
-
-
-# Hi there, I'm [Adel Tharwat] 👋
+# Hi there, I'm Adel Tharwat 👋
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://linkedin.com/in/adel-tharwat-15b873182)
 [![Gmail](https://img.shields.io/badge/Email-Here-red?logo=gmail)](mailto:adeltharwatfathi@gmail.com)
@@ -25,6 +22,15 @@
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
+
+## 📊 GitHub Stats
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=AdelTharwat&show_icons=true&theme=radical)
+
+## 🔥 Streak
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=AdelTharwat&theme=radical)
+
+## 🛠️ Languages & Tools
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AdelTharwat&layout=compact&theme=radical)
 
 
 <!--
